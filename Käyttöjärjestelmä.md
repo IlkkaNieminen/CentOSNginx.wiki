@@ -26,4 +26,18 @@ Asenna:
 
 `sudo dnf install webmin`
 
+## Palomuuri
+Järjestelmän oletuspalomuuriin `firewallD` asennettiin graafinen käyttöliittymä:
+
+`sudo yum install firewall-config`
+
+### Palomuurin säännöt:
+
+Palomuuriin tehtiin seuraavat sallivat säännöt:
+
+| Protokolla | Lähdeosoite | Kohdeosoite | Sääntö |
+|---|---|---|---|
+| TCP 80 | any | 192.168.196.131/32 | allow |
+| TCP10000 | any | 192.168.196.131/32 | allow |
+
 
