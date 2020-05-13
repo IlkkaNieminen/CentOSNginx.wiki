@@ -47,9 +47,9 @@ sudo yum install firewall-config`
 
 Palomuuriin tehtiin seuraavat sallivat säännöt:
 
-| Protokolla | Lähdeosoite | Kohdeosoite | Sääntö |
-|---|---|---|---|
-| TCP 80 | any | 192.168.196.131/32 | allow |
-| TCP10000 | any | 192.168.196.131/32 | allow |
+| Sovellus | Protokolla | Lähdeosoite | Kohdeosoite | Sääntö |
+|---|---|---|---|---|
+| Nginx-webpalvelin | TCP 80 | any | 192.168.196.131/32 | allow |
+| Webmin-hallinta | TCP10000 | any | 192.168.196.131/32 | allow |
 
 
